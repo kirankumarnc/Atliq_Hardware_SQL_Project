@@ -77,9 +77,9 @@ Gross Margin %    = Gross Margin / Net Sales
 
 | # | Task | Script | Status |
 |---|---|---|---|
-| 1 | Monthly product-level sales report for Croma India (FY 2021) | [Task_1](Tasks/Task_1_Croma_Monthly_Product_Sales/) |  Done ([#1](../../issues/1)) |
-| 2 | Monthly gross sales report for Croma India | [Task_2](Tasks/Task_2_Croma_Monthly_Gross_Sales/) |  Done ([#2](../../issues/2)) |
-| 3 | Yearly gross sales report for Croma India | [Task_3](Tasks/Task_3_Croma_Yearly_Gross_Sales/) |  Done ([#3](../../issues/3)) |
+| 1 | Monthly product-level sales report for Croma India (FY 2021) | [Task_01](Tasks/Task_01/) |  Done ([#1](../../issues/1)) |
+| 2 | Monthly gross sales report for Croma India | [Task_02](Tasks/Task_02/) |  Done ([#2](../../issues/2)) |
+| 3 | Yearly gross sales report for Croma India | [Task_03](Tasks/Task_03/) |  Done ([#3](../../issues/3)) |
 
 ---
 
