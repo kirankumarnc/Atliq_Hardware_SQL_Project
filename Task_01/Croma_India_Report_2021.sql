@@ -42,4 +42,3 @@ WHERE
 	customer_code = 90002002 AND 
     get_fiscal_year(date) = 2021
 ORDER BY date ASC;
-
